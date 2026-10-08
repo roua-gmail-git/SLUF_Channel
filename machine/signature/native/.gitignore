@@ -1,0 +1,4 @@
+# Built per machine by build_secp256k1.sh -- never commit or copy between
+# architectures. A binary from another arch fails to load and, since there is
+# no fallback, the process refuses to start.
+secp256k1.node

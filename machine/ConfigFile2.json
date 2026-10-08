@@ -1,0 +1,39 @@
+{
+    "End_Event":["TimeWindow","Date","FileSize", "NummberOfTransactions"],
+    "EndRule_index": 0,
+    "Time_Window_InHours": 1,
+    "fileSize_InBytes": 10240,
+    "NummberOfTransactions": 10,
+    "Actor_Connection":["TCP_Size","TCP_Timer","HTTP","MQTT"],
+    "Connection_index":3,
+    "MQTT_BrokerURL":"mqtt://127.0.0.2:1883",
+    "MQTT_Topic":"sluf/pmu/json",
+    "Communication_Type":["HTTPS","QKD","PQC"],
+    "Communication_Type_index":0,
+    "TCP_SizeBytes":"NaN",
+    "TCP_Timer_InMS": 1,
+    "LocalActorPort": 5000,
+    "LocalActorHost":"127.0.0.2",
+    "localActorType":["Server", "Client"],
+    "localActorType_index": 0,
+    "myID": "machine2",
+    "largeDataPort":7002,
+    "externalJudgeIP":"127.0.0.7",
+    "externalJudgePort":60000,
+    "localRepliePort":5001,
+    "streaming": false,
+    "LocalActorOutputType":["hex","String"],
+    "LocalActorOutputType_index":0,
+   "LocalActorInputData":["SMU","PMU","PMU+SMU","JSON"],
+    "LocalActorInputData_index":3,
+    "SoftRules": {
+        "enabled": false,
+        "useCase": "PMU_C37_118_CONTROL_CENTER_VALIDATION",
+        "pluginPath": "../PMU_UC/pmu_c37118_soft_rules.js",
+        "configPath": "../PMU_UC/pmu_c37118_soft_rules.config.json"
+    }
+    
+
+
+
+}

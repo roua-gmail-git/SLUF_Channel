@@ -1,0 +1,35 @@
+{
+  "protocol": "IEEE C37.118.2-2011",
+  "purpose": "Accept only complete DATA frames that match this accepted CFG-2 profile.",
+  "rules": {
+    "allowedDataSyncHex": ["aa01"],
+    "expectedCommonFrameIdcode": 48879,
+    "minimumFrameBytes": 16,
+    "maximumFrameBytes": 4096,
+    "requireDeclaredSizeMatch": true,
+    "requireCfg2LayoutMatch": true,
+    "requireCrcCcittFalse": true
+  },
+  "acceptedCfg2Profile": {
+    "stationName": "VILLASnode",
+    "commonFrameIdcode": 48879,
+    "dataFormats": {
+      "phasor": "fixed",
+      "frequencyAndRocof": "fixed",
+      "analog": "fixed"
+    },
+    "counts": {
+      "phasors": 2,
+      "analogs": 1,
+      "digitalWords": 0
+    }
+  },
+  "crc": {
+    "algorithm": "CRC-16/CCITT-FALSE",
+    "polynomial": "0x1021",
+    "initialValue": "0xFFFF",
+    "xorOut": "0x0000",
+    "byteOrder": "big-endian",
+    "scope": "all bytes except the final two-byte CHK field"
+  }
+}

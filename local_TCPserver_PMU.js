@@ -1,7 +1,11 @@
-// this a mock TCP server that sends C37.118 frames with dummy payload data at a fixed interval
+// this is a mock TCP server that sends C37.118-style PMU frames at a fixed interval
 
-
+// PMU_BAD_FRAME_EVERY_N=100 node local_TCPserver_PMU.js
+// PMU_BAD_FRAME_EVERY_N=NaN node local_TCPserver_PMU.js
 'use strict';
+
+require('./machine/runtime/EnvLoader').load();
+require('./machine/runtime/CpuAffinity').applyForegroundProcess();
 
 const net = require('net');
 
@@ -11,6 +15,9 @@ const SEND_INTERVAL_MS = Number(process.env.SEND_INTERVAL_MS) || 20;
 const FRAME_SIZE = 132;
 const ID_CODE = Number(process.env.C37118_ID_CODE) || 1;
 const SYNC_WORD = 0xaa01; // 0xAA sync + data frame type
+const BAD_FRAME_MODE = String(process.env.PMU_BAD_FRAME_EVERY_N ?? '').trim();
+const BAD_FRAME_EVERY_N = Number(BAD_FRAME_MODE);
+const ALWAYS_SEND_BAD_FRAMES = BAD_FRAME_MODE.toLowerCase() === 'nan';
 
 let global_sequence = 0;
 
@@ -29,6 +36,45 @@ function crc16_ccitt_false(buffer) {
     return crc;
 }
 
+function scaled_int32(value, scale) {
+    return Math.round(value * scale);
+}
+
+function measurement_for_sequence(sequence) {
+    const elapsed_seconds = sequence * (SEND_INTERVAL_MS / 1000);
+    const measurement = {
+        status_valid: true,
+        time_synchronized: true,
+        voltage_pu: 1.01 + 0.015 * Math.sin(elapsed_seconds / 8),
+        angle_deg: -3.4 + 1.5 * Math.sin(elapsed_seconds / 11),
+        frequency_hz: 50 + 0.03 * Math.sin(elapsed_seconds / 6),
+        rocof_hz_per_s: 0.005 * Math.cos(elapsed_seconds / 6)
+    };
+
+    if (
+        ALWAYS_SEND_BAD_FRAMES === true ||
+        (BAD_FRAME_EVERY_N > 0 && sequence > 0 && sequence % BAD_FRAME_EVERY_N === 0)
+    ) {
+        measurement.frequency_hz = 56.2;
+        measurement.rocof_hz_per_s = 12;
+    }
+
+    return measurement;
+}
+
+function write_pmu_measurement_payload(frame, sequence) {
+    const measurement = measurement_for_sequence(sequence);
+
+    frame.writeUInt8(measurement.status_valid === true ? 1 : 0, 14);
+    frame.writeUInt8(measurement.time_synchronized === true ? 1 : 0, 15);
+    frame.writeUInt32BE(sequence >>> 0, 16);
+    frame.writeInt32BE(scaled_int32(measurement.voltage_pu, 1000), 20);
+    frame.writeInt32BE(scaled_int32(measurement.angle_deg, 1000), 24);
+    frame.writeInt32BE(scaled_int32(measurement.frequency_hz, 1000), 28);
+    frame.writeInt32BE(scaled_int32(measurement.rocof_hz_per_s, 1000), 32);
+    frame.writeUInt16BE(0, 36);
+}
+
 function build_c37118_frame(sequence) {
     const frame = Buffer.alloc(FRAME_SIZE);
     const now_ms = Date.now();
@@ -42,10 +88,7 @@ function build_c37118_frame(sequence) {
     frame.writeUInt32BE(soc, 6);
     frame.writeUInt32BE(fracsec, 10);
 
-    // Payload region: bytes 14..71 (58 bytes)
-    for (let i = 14; i < FRAME_SIZE - 2; i++) {
-        frame[i] = (sequence + i - 14) & 0xff;
-    }
+    write_pmu_measurement_payload(frame, sequence);
 
     const checksum = crc16_ccitt_false(frame.subarray(0, FRAME_SIZE - 2));
     frame.writeUInt16BE(checksum, FRAME_SIZE - 2);
