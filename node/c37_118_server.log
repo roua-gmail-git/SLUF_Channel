@@ -1,0 +1,14 @@
+nohup: ignoring input
+08:48:07 info node             This is VILLASnode [1m[33m1.1.0[0m[0m (built on [1m[35mMay 21 2026[0m[0m, [1m[35m18:38:05[0m[0m)
+08:48:07 info signals          Initialize subsystem
+08:48:07 info config           Reading configuration from local file: c37_118_server.conf
+08:48:07 info memory           Initialize memory sub-system: #hugepages=100
+08:48:07 warn memory:mmap      Running in an unprivileged environment. Hugepages are not used!
+08:48:07 warn memory           Running in an unprivileged environment. Memory is not locked to RAM!
+08:48:07 info kernel:rt        Initialize sub-system
+08:48:07 warn kernel:rt        We recommend to use an PREEMPT_RT patched kernel!
+08:48:07 warn kernel:rt        You might want to use the 'priority' setting to increase villas-node's process priority
+08:48:07 warn kernel:rt        You might want to use the 'affinity' setting to pin villas-node to dedicate CPU cores
+08:48:07 info node:signal.v2   Initialized node type which is used by 1 nodes
+08:48:07 info node:c37.118     Initialized node type which is used by 1 nodes
+08:48:07  err node             could not bind port 9982 on 137.226.133.171

@@ -1,0 +1,11 @@
+cd /home/rhm/Videos/SLUF
+PMU_BAD_FRAME_EVERY_N=100 node local_TCPserver_PMU.js
+
+
+cd /home/rhm/Videos/SLUF/machine
+SOFT_RULES_LOG_REJECTIONS=1 npm run machine1
+
+
+
+cd /home/rhm/Videos/SLUF/machine
+SOFT_RULES_LOG_REJECTIONS=1 npm run machine2

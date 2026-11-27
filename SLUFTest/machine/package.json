@@ -1,0 +1,13 @@
+{
+  "name": "machine",
+  "scripts": {
+    "test": "node --test signature/secp256k1.test.js tests/*.test.js",
+    "machine1": "node main1",
+    "machine2": "node main2",
+    "check": "find . -path './node_modules' -prune -o -name '*.js' -print | xargs -n 1 node --check"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "moment": "^2.30.1"
+  }
+}

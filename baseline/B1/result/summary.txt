@@ -1,0 +1,4 @@
+metric	value_count	unit	mean	sample_stddev	excluded_records
+machine2_transaction_create_and_send_ms	15813	ms	1.048089	0.501962	100
+machine1_transactions_per_second	218	transactions/s	49.96789	0.625035	100
+machine1_ack_create_from_receive_ms	15813	ms	0.497249	0.36955	100

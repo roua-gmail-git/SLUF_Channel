@@ -1,0 +1,15 @@
+{
+  "name": "b4",
+  "version": "1.0.0",
+  "description": "This folder contains a standalone two-machine `B4_PROOF_BASED` setup based on the benchmark logic in `SLUF-Testold`.",
+  "main": "calculate_result.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "snarkjs": "^0.7.5"
+  }
+}

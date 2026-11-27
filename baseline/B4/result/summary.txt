@@ -1,0 +1,9 @@
+metric	value_count	unit	mean	sample_stddev	excluded_records
+transaction_sent_bytes	475	bytes	1482.661053	27.501378	100
+ack_validation_ms	474	ms	5.516427	0.818007	100
+machine2_transaction_ready_ms	474	ms	7.524323	1.433368	100
+machine2_proof_generation_ms	474	ms	591.144423	28.598159	100
+machine1_validated_and_verified_transactions_per_second	242	transactions/s	1.652893	0.477037	100
+machine1_digital_validation_ms	474	ms	5.412201	0.434545	100
+machine1_proof_verification_ms	474	ms	158.627939	15.365274	100
+machine1_ack_creation_ms	474	ms	6.202368	0.882661	100

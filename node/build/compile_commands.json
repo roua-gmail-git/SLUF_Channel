@@ -1,0 +1,1046 @@
+[
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/base64.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/base64.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/base64.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/base64.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/buffer.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/buffer.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/buffer.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/buffer.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/common.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/common.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/common.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/common.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/compat.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/compat.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/compat.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/compat.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/cpuset.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/cpuset.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/cpuset.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/cpuset.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/dsp/pid.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/dsp/pid.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/dsp/pid.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/dsp/pid.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/hist.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/hist.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/hist.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/hist.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/kernel.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/kernel.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/kernel.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/kernel.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/rt.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/rt.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/rt.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/rt.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/list.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/list.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/log.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/log.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/log.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/log.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/memory_manager.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/memory_manager.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/memory_manager.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/memory_manager.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/memory.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/memory.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/memory.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/memory.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/plugin.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/plugin.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/plugin.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/plugin.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/popen.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/popen.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/popen.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/popen.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/table.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/table.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/table.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/table.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/task.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/task.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/task.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/task.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/terminal.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/terminal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/terminal.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/terminal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/timing.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/timing.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/timing.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/timing.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/tool.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/tool.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/tool.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/tool.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/utils.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/utils.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/utils.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/utils.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/uuid.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/uuid.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/uuid.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/uuid.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/version.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/version.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/version.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/version.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/devices/device_connection.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/devices/device_connection.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/devices/device_connection.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/devices/device_connection.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/devices/ip_device.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/devices/ip_device.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/devices/ip_device.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/devices/ip_device.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/devices/linux_driver.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/devices/linux_driver.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/devices/linux_driver.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/devices/linux_driver.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/devices/pci_device.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/devices/pci_device.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/devices/pci_device.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/devices/pci_device.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/devices/platform_device.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/devices/platform_device.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/devices/platform_device.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/devices/platform_device.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/vfio_device.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/vfio_device.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/vfio_device.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/vfio_device.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/vfio_group.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/vfio_group.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/vfio_group.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/vfio_group.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/kernel/vfio_container.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/kernel/vfio_container.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/kernel/vfio_container.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/kernel/vfio_container.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/common/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_common_EXPORTS -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-common.dir/tsc.cpp.o -c /home/rhm/Videos/Villas/node/common/lib/tsc.cpp",
+  "file": "/home/rhm/Videos/Villas/node/common/lib/tsc.cpp",
+  "output": "common/lib/CMakeFiles/villas-common.dir/tsc.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/capabilities.cpp.o -c /home/rhm/Videos/Villas/node/lib/capabilities.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/capabilities.cpp",
+  "output": "lib/CMakeFiles/villas.dir/capabilities.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/config_helper.cpp.o -c /home/rhm/Videos/Villas/node/lib/config_helper.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/config_helper.cpp",
+  "output": "lib/CMakeFiles/villas.dir/config_helper.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/config.cpp.o -c /home/rhm/Videos/Villas/node/lib/config.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/config.cpp",
+  "output": "lib/CMakeFiles/villas.dir/config.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/dumper.cpp.o -c /home/rhm/Videos/Villas/node/lib/dumper.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/dumper.cpp",
+  "output": "lib/CMakeFiles/villas.dir/dumper.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/format.cpp.o -c /home/rhm/Videos/Villas/node/lib/format.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/format.cpp",
+  "output": "lib/CMakeFiles/villas.dir/format.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/mapping.cpp.o -c /home/rhm/Videos/Villas/node/lib/mapping.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/mapping.cpp",
+  "output": "lib/CMakeFiles/villas.dir/mapping.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/mapping_list.cpp.o -c /home/rhm/Videos/Villas/node/lib/mapping_list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/mapping_list.cpp",
+  "output": "lib/CMakeFiles/villas.dir/mapping_list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/memory.cpp.o -c /home/rhm/Videos/Villas/node/lib/memory.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/memory.cpp",
+  "output": "lib/CMakeFiles/villas.dir/memory.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/memory/heap.cpp.o -c /home/rhm/Videos/Villas/node/lib/memory/heap.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/memory/heap.cpp",
+  "output": "lib/CMakeFiles/villas.dir/memory/heap.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/memory/managed.cpp.o -c /home/rhm/Videos/Villas/node/lib/memory/managed.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/memory/managed.cpp",
+  "output": "lib/CMakeFiles/villas.dir/memory/managed.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/memory/mmap.cpp.o -c /home/rhm/Videos/Villas/node/lib/memory/mmap.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/memory/mmap.cpp",
+  "output": "lib/CMakeFiles/villas.dir/memory/mmap.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/node_direction.cpp.o -c /home/rhm/Videos/Villas/node/lib/node_direction.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/node_direction.cpp",
+  "output": "lib/CMakeFiles/villas.dir/node_direction.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/node.cpp.o -c /home/rhm/Videos/Villas/node/lib/node.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/node.cpp",
+  "output": "lib/CMakeFiles/villas.dir/node.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/node_capi.cpp.o -c /home/rhm/Videos/Villas/node/lib/node_capi.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/node_capi.cpp",
+  "output": "lib/CMakeFiles/villas.dir/node_capi.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/node_compat.cpp.o -c /home/rhm/Videos/Villas/node/lib/node_compat.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/node_compat.cpp",
+  "output": "lib/CMakeFiles/villas.dir/node_compat.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/node_list.cpp.o -c /home/rhm/Videos/Villas/node/lib/node_list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/node_list.cpp",
+  "output": "lib/CMakeFiles/villas.dir/node_list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/path_destination.cpp.o -c /home/rhm/Videos/Villas/node/lib/path_destination.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/path_destination.cpp",
+  "output": "lib/CMakeFiles/villas.dir/path_destination.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/path_source.cpp.o -c /home/rhm/Videos/Villas/node/lib/path_source.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/path_source.cpp",
+  "output": "lib/CMakeFiles/villas.dir/path_source.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/path.cpp.o -c /home/rhm/Videos/Villas/node/lib/path.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/path.cpp",
+  "output": "lib/CMakeFiles/villas.dir/path.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/path_list.cpp.o -c /home/rhm/Videos/Villas/node/lib/path_list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/path_list.cpp",
+  "output": "lib/CMakeFiles/villas.dir/path_list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/pool.cpp.o -c /home/rhm/Videos/Villas/node/lib/pool.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/pool.cpp",
+  "output": "lib/CMakeFiles/villas.dir/pool.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/queue_signalled.cpp.o -c /home/rhm/Videos/Villas/node/lib/queue_signalled.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/queue_signalled.cpp",
+  "output": "lib/CMakeFiles/villas.dir/queue_signalled.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/queue.cpp.o -c /home/rhm/Videos/Villas/node/lib/queue.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/queue.cpp",
+  "output": "lib/CMakeFiles/villas.dir/queue.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/sample.cpp.o -c /home/rhm/Videos/Villas/node/lib/sample.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/sample.cpp",
+  "output": "lib/CMakeFiles/villas.dir/sample.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/shmem.cpp.o -c /home/rhm/Videos/Villas/node/lib/shmem.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/shmem.cpp",
+  "output": "lib/CMakeFiles/villas.dir/shmem.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/signal_data.cpp.o -c /home/rhm/Videos/Villas/node/lib/signal_data.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/signal_data.cpp",
+  "output": "lib/CMakeFiles/villas.dir/signal_data.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/signal_list.cpp.o -c /home/rhm/Videos/Villas/node/lib/signal_list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/signal_list.cpp",
+  "output": "lib/CMakeFiles/villas.dir/signal_list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/signal_type.cpp.o -c /home/rhm/Videos/Villas/node/lib/signal_type.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/signal_type.cpp",
+  "output": "lib/CMakeFiles/villas.dir/signal_type.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/signal.cpp.o -c /home/rhm/Videos/Villas/node/lib/signal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/signal.cpp",
+  "output": "lib/CMakeFiles/villas.dir/signal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/socket_addr.cpp.o -c /home/rhm/Videos/Villas/node/lib/socket_addr.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/socket_addr.cpp",
+  "output": "lib/CMakeFiles/villas.dir/socket_addr.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/stats.cpp.o -c /home/rhm/Videos/Villas/node/lib/stats.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/stats.cpp",
+  "output": "lib/CMakeFiles/villas.dir/stats.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/super_node.cpp.o -c /home/rhm/Videos/Villas/node/lib/super_node.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/super_node.cpp",
+  "output": "lib/CMakeFiles/villas.dir/super_node.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/tagged_union.cpp.o -c /home/rhm/Videos/Villas/node/lib/tagged_union.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/tagged_union.cpp",
+  "output": "lib/CMakeFiles/villas.dir/tagged_union.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/web.cpp.o -c /home/rhm/Videos/Villas/node/lib/web.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/web.cpp",
+  "output": "lib/CMakeFiles/villas.dir/web.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/hook.cpp.o -c /home/rhm/Videos/Villas/node/lib/hook.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hook.cpp",
+  "output": "lib/CMakeFiles/villas.dir/hook.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/hook_list.cpp.o -c /home/rhm/Videos/Villas/node/lib/hook_list.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hook_list.cpp",
+  "output": "lib/CMakeFiles/villas.dir/hook_list.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/api.cpp.o -c /home/rhm/Videos/Villas/node/lib/api.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api.cpp",
+  "output": "lib/CMakeFiles/villas.dir/api.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/kernel/nl.cpp.o -c /home/rhm/Videos/Villas/node/lib/kernel/nl.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/kernel/nl.cpp",
+  "output": "lib/CMakeFiles/villas.dir/kernel/nl.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/kernel/tc.cpp.o -c /home/rhm/Videos/Villas/node/lib/kernel/tc.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/kernel/tc.cpp",
+  "output": "lib/CMakeFiles/villas.dir/kernel/tc.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/kernel/tc_netem.cpp.o -c /home/rhm/Videos/Villas/node/lib/kernel/tc_netem.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/kernel/tc_netem.cpp",
+  "output": "lib/CMakeFiles/villas.dir/kernel/tc_netem.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dvillas_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -I/home/rhm/Videos/Villas/node/build/lib/formats -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/villas.dir/kernel/if.cpp.o -c /home/rhm/Videos/Villas/node/lib/kernel/if.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/kernel/if.cpp",
+  "output": "lib/CMakeFiles/villas.dir/kernel/if.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/loopback_internal.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/loopback_internal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/loopback_internal.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/loopback_internal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/api.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/api.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/api.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/api.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/influxdb.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/influxdb.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/influxdb.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/influxdb.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/stats.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/stats.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/stats.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/stats.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/signal.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/signal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/signal.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/signal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/signal_v1.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/signal_v1.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/signal_v1.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/signal_v1.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/loopback.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/loopback.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/loopback.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/loopback.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/test_rtt.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/test_rtt.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/test_rtt.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/test_rtt.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/socket.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/socket.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/socket.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/socket.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/c37_118.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/c37_118.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/c37_118.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/c37_118.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/c37_118/parser.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/c37_118/parser.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/c37_118/parser.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/c37_118/parser.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/file.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/file.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/file.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/file.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/exec.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/exec.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/exec.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/exec.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/shmem.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/shmem.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/shmem.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/shmem.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/ngsi.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/ngsi.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/ngsi.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/ngsi.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/websocket.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/websocket.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/websocket.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/websocket.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/can.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/can.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/can.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/can.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/nodes",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/nodes.dir/example.cpp.o -c /home/rhm/Videos/Villas/node/lib/nodes/example.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/nodes/example.cpp",
+  "output": "lib/nodes/CMakeFiles/nodes.dir/example.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/protobuf.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/protobuf.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/protobuf.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/protobuf.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/cc -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu11 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/villas.pb-c.c.o -c /home/rhm/Videos/Villas/node/build/lib/formats/villas.pb-c.c",
+  "file": "/home/rhm/Videos/Villas/node/build/lib/formats/villas.pb-c.c",
+  "output": "lib/formats/CMakeFiles/formats.dir/villas.pb-c.c.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/column.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/column.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/column.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/column.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/iotagent_ul.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/iotagent_ul.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/iotagent_ul.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/iotagent_ul.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/json_edgeflex.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/json_edgeflex.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/json_edgeflex.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/json_edgeflex.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/json_kafka.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/json_kafka.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/json_kafka.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/json_kafka.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/json_reserve.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/json_reserve.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/json_reserve.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/json_reserve.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/json.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/json.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/json.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/json.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/line.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/line.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/line.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/line.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/msg.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/msg.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/msg.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/msg.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/opal_asyncip.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/opal_asyncip.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/opal_asyncip.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/opal_asyncip.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/raw.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/raw.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/raw.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/raw.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/value.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/value.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/value.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/value.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/villas_binary.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/villas_binary.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/villas_binary.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/villas_binary.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/formats",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/lib/formats -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/formats.dir/villas_human.cpp.o -c /home/rhm/Videos/Villas/node/lib/formats/villas_human.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/formats/villas_human.cpp",
+  "output": "lib/formats/CMakeFiles/formats.dir/villas_human.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/average.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/average.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/average.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/average.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/cast.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/cast.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/cast.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/cast.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/decimate.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/decimate.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/decimate.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/decimate.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/digest.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/digest.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/digest.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/digest.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/dp.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/dp.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/dp.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/dp.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/drop.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/drop.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/drop.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/drop.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/dump.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/dump.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/dump.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/dump.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/ebm.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/ebm.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/ebm.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/ebm.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/fix.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/fix.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/fix.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/fix.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/frame.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/frame.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/frame.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/frame.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/gate.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/gate.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/gate.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/gate.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/jitter_calc.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/jitter_calc.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/jitter_calc.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/jitter_calc.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/limit_rate.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/limit_rate.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/limit_rate.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/limit_rate.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/limit_value.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/limit_value.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/limit_value.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/limit_value.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/ma.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/ma.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/ma.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/ma.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/power.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/power.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/power.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/power.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/pmu.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/pmu.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/pmu.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/pmu.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/pmu_dft.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/pmu_dft.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/pmu_dft.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/pmu_dft.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/pmu_ipdft.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/pmu_ipdft.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/pmu_ipdft.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/pmu_ipdft.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/pps_ts.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/pps_ts.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/pps_ts.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/pps_ts.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/print.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/print.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/print.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/print.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/reorder_ts.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/reorder_ts.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/reorder_ts.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/reorder_ts.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/restart.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/restart.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/restart.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/restart.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/rms.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/rms.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/rms.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/rms.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/round.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/round.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/round.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/round.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/scale.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/scale.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/scale.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/scale.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/shift_seq.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/shift_seq.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/shift_seq.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/shift_seq.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/shift_ts.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/shift_ts.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/shift_ts.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/shift_ts.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/skip_first.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/skip_first.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/skip_first.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/skip_first.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/stats.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/stats.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/stats.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/stats.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/hooks",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -fopenmp -o CMakeFiles/hooks.dir/ts.cpp.o -c /home/rhm/Videos/Villas/node/lib/hooks/ts.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/hooks/ts.cpp",
+  "output": "lib/hooks/CMakeFiles/hooks.dir/ts.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/session.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/session.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/session.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/session.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/request.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/request.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/request.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/request.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/response.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/response.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/response.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/response.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/universal.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/universal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/universal.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/universal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/path.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/path.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/path.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/path.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/universal.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/universal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/universal.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/universal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/status.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/status.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/status.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/status.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/capabiltities.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/capabiltities.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/capabiltities.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/capabiltities.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/config.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/config.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/config.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/config.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/shutdown.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/shutdown.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/shutdown.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/shutdown.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/restart.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/restart.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/restart.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/restart.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/nodes.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/nodes.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/nodes.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/nodes.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node_info.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node_info.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node_info.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node_info.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node_action.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node_action.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node_action.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node_action.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node_stats.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node_stats.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node_stats.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node_stats.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node_stats_reset.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node_stats_reset.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node_stats_reset.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node_stats_reset.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/node_file.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/node_file.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/node_file.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/node_file.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/metrics.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/metrics.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/metrics.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/metrics.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/paths.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/paths.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/paths.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/paths.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/path_info.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/path_info.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/path_info.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/path_info.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/path_action.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/path_action.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/path_action.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/path_action.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/universal/status.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/universal/status.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/universal/status.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/universal/status.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/universal/info.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/universal/info.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/universal/info.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/universal/info.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/universal/channel.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/universal/channel.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/universal/channel.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/universal/channel.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/lib/api",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -fPIC -o CMakeFiles/api.dir/requests/universal/channels.cpp.o -c /home/rhm/Videos/Villas/node/lib/api/requests/universal/channels.cpp",
+  "file": "/home/rhm/Videos/Villas/node/lib/api/requests/universal/channels.cpp",
+  "output": "lib/api/CMakeFiles/api.dir/requests/universal/channels.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-node.dir/villas-node.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-node.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-node.cpp",
+  "output": "src/CMakeFiles/villas-node.dir/villas-node.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-test-config.dir/villas-test-config.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-test-config.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-test-config.cpp",
+  "output": "src/CMakeFiles/villas-test-config.dir/villas-test-config.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-compare.dir/villas-compare.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-compare.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-compare.cpp",
+  "output": "src/CMakeFiles/villas-compare.dir/villas-compare.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-convert.dir/villas-convert.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-convert.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-convert.cpp",
+  "output": "src/CMakeFiles/villas-convert.dir/villas-convert.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-pipe.dir/villas-pipe.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-pipe.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-pipe.cpp",
+  "output": "src/CMakeFiles/villas-pipe.dir/villas-pipe.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-signal.dir/villas-signal.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-signal.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-signal.cpp",
+  "output": "src/CMakeFiles/villas-signal.dir/villas-signal.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/uuid -isystem /usr/include/libnl3 -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-relay.dir/villas-relay.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-relay.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-relay.cpp",
+  "output": "src/CMakeFiles/villas-relay.dir/villas-relay.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-conf2json.dir/villas-conf2json.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-conf2json.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-conf2json.cpp",
+  "output": "src/CMakeFiles/villas-conf2json.dir/villas-conf2json.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/src",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-hook.dir/villas-hook.cpp.o -c /home/rhm/Videos/Villas/node/src/villas-hook.cpp",
+  "file": "/home/rhm/Videos/Villas/node/src/villas-hook.cpp",
+  "output": "src/CMakeFiles/villas-hook.dir/villas-hook.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/plugins",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -DVILLAS -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -Dexample_hook_EXPORTS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -fPIC -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/example_hook.dir/example_hook.cpp.o -c /home/rhm/Videos/Villas/node/plugins/example_hook.cpp",
+  "file": "/home/rhm/Videos/Villas/node/plugins/example_hook.cpp",
+  "output": "plugins/CMakeFiles/example_hook.dir/example_hook.cpp.o"
+},
+{
+  "directory": "/home/rhm/Videos/Villas/node/build/clients/shmem",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -D_GNU_SOURCE -D_POSIX_C_SOURCE=200809L -D__STDC_FORMAT_MACROS -I/home/rhm/Videos/Villas/node/build/include -I/home/rhm/Videos/Villas/node/include -I/home/rhm/Videos/Villas/node/build/common/include -I/home/rhm/Videos/Villas/node/common/include -isystem /usr/include/libnl3 -isystem /usr/include/uuid -g -std=gnu++20 -Wall -Wno-unknown-pragmas -Wno-unknown-warning-option -Wno-vla-cxx-extension -Wno-unused-command-line-argument -fdiagnostics-color=auto -Werror -o CMakeFiles/villas-shmem.dir/villas-shmem.cpp.o -c /home/rhm/Videos/Villas/node/clients/shmem/villas-shmem.cpp",
+  "file": "/home/rhm/Videos/Villas/node/clients/shmem/villas-shmem.cpp",
+  "output": "clients/shmem/CMakeFiles/villas-shmem.dir/villas-shmem.cpp.o"
+}
+]

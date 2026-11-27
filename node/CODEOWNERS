@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2014-2023 Institute for Automation of Complex Power Systems, RWTH Aachen University
+# SPDX-License-Identifier: Apache-2.0
+
+# These owners will be the default owners for everything in
+# the repo. Unless a later match takes precedence,
+# @stv0g will be requested for
+# review when someone opens a pull request.
+*       @stv0g @n-eiling
+
+# Order is important; the last matching pattern takes the most
+# precedence. When someone opens a pull request that only
+# modifies the following files, only the following members
+# and not the global owner(s) will be requested for a review.
+
+# FPGA
+fpga                                                @n-eiling
+/lib/nodes/fpga.cpp                                 @n-eiling
+/include/villas/nodes/fpga.hpp                      @n-eiling
+/tools/hwdef-parse.py                               @n-eiling
+/tools/fpga-*                                       @n-eiling
+/fpga                                               @n-eiling
+/etc/examples/nodes/fpga.conf                       @n-eiling
+/etc/fpga                                           @n-eiling
+/doc/openapi/components/schemas/nodes/fpga.yaml     @n-eiling
+
+# IEC 61850
+/lib/nodes/iec61850.cpp                             @windrad6
+/include/villas/nodes/iec61850.hpp                  @windrad6
+/lib/nodes/iec61850_goose.cpp                       @windrad6
+/include/villas/nodes/iec61850_goose.hpp            @windrad6
+/lib/nodes/iec61850_sv.cpp                          @windrad6
+/include/villas/nodes/iec61850_sv.hpp               @windrad6
+
+# PMU
+/lib/nodes/libiec61850_goose.cpp                    @windrad6
+/include/villas/nodes/libiec61850_goose.hpp         @windrad6
+/lib/nodes/uldaq.cpp                                @windrad6
+/include/villas/nodes/uldaq.hpp                     @windrad6
+/lib/dumper.cpp                                     @windrad6
+/include/villas/dumper.hpp                          @windrad6
+
+# VFIO related files
+/common/lib/kernel                                  @n-eiling
+/common/include/villas/kernel                       @n-eiling

@@ -1,0 +1,2 @@
+cd /home/rhm/Videos/Villas/node
+./build/src/villas-node c37_118_server.conf

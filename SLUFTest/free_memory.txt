@@ -1,0 +1,5 @@
+pkill -f "tsserver.js"; pkill -f "typingsInstaller.js"; pkill -f "types-registry"; pkill -f "jsonServerMain"; sudo sh -c 'sync; echo 3 > /proc/sys/vm/drop_caches'; free -h
+
+
+
+vcgencmd get_throttled

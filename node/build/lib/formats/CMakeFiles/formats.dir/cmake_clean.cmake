@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/formats.dir/column.cpp.o"
+  "CMakeFiles/formats.dir/column.cpp.o.d"
+  "CMakeFiles/formats.dir/iotagent_ul.cpp.o"
+  "CMakeFiles/formats.dir/iotagent_ul.cpp.o.d"
+  "CMakeFiles/formats.dir/json.cpp.o"
+  "CMakeFiles/formats.dir/json.cpp.o.d"
+  "CMakeFiles/formats.dir/json_edgeflex.cpp.o"
+  "CMakeFiles/formats.dir/json_edgeflex.cpp.o.d"
+  "CMakeFiles/formats.dir/json_kafka.cpp.o"
+  "CMakeFiles/formats.dir/json_kafka.cpp.o.d"
+  "CMakeFiles/formats.dir/json_reserve.cpp.o"
+  "CMakeFiles/formats.dir/json_reserve.cpp.o.d"
+  "CMakeFiles/formats.dir/line.cpp.o"
+  "CMakeFiles/formats.dir/line.cpp.o.d"
+  "CMakeFiles/formats.dir/msg.cpp.o"
+  "CMakeFiles/formats.dir/msg.cpp.o.d"
+  "CMakeFiles/formats.dir/opal_asyncip.cpp.o"
+  "CMakeFiles/formats.dir/opal_asyncip.cpp.o.d"
+  "CMakeFiles/formats.dir/protobuf.cpp.o"
+  "CMakeFiles/formats.dir/protobuf.cpp.o.d"
+  "CMakeFiles/formats.dir/raw.cpp.o"
+  "CMakeFiles/formats.dir/raw.cpp.o.d"
+  "CMakeFiles/formats.dir/value.cpp.o"
+  "CMakeFiles/formats.dir/value.cpp.o.d"
+  "CMakeFiles/formats.dir/villas.pb-c.c.o"
+  "CMakeFiles/formats.dir/villas.pb-c.c.o.d"
+  "CMakeFiles/formats.dir/villas_binary.cpp.o"
+  "CMakeFiles/formats.dir/villas_binary.cpp.o.d"
+  "CMakeFiles/formats.dir/villas_human.cpp.o"
+  "CMakeFiles/formats.dir/villas_human.cpp.o.d"
+  "libformats.a"
+  "libformats.pdb"
+  "villas.pb-c.c"
+  "villas.pb-c.h"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C CXX)
+  include(CMakeFiles/formats.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
